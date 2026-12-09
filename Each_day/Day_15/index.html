@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý sinh viên - Day 15</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Quản lý điểm sinh viên</h1>
+
+    <form action="students.php" method="POST">
+        <h3>Thêm sinh viên mới (POST)</h3>
+        <input type="text" name="id" placeholder="Mã SV (vd: SV07)" required>
+        <input type="text" name="name" placeholder="Họ tên" required>
+        <input type="text" name="class" placeholder="Lớp (vd: PHP01)" required>
+        <input type="number" name="math" placeholder="Toán" min="0" max="10" step="0.1" required>
+        <input type="number" name="lit" placeholder="Văn" min="0" max="10" step="0.1" required>
+        <input type="number" name="eng" placeholder="Anh" min="0" max="10" step="0.1" required>
+        <button type="submit">Thêm SV</button>
+    </form>
+
+    <form action="students.php" method="GET">
+        <h3>Xem &amp; lọc danh sách (GET)</h3>
+        <select name="class">
+            <option value="">Tất cả các lớp</option>
+            <option value="PHP01">PHP01</option>
+            <option value="PHP02">PHP02</option>
+        </select>
+        <label>
+            <input type="checkbox" name="only_hb" value="1">
+            Chỉ xem SV học bổng (&ge; 8.0)
+        </label>
+        <button type="submit">Xem bảng</button>
+    </form>
+</body>
+</html>
