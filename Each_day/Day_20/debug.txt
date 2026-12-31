@@ -1,0 +1,21 @@
+* lớp trìu tượng abstract class, không thể khai báo mới
+ví dụ: abstract class person{
+	public function hello(){
+		return 'Lớp trìu tượng';
+	}
+	}
+	
+	$newPerson=new person(); //lỗi ngay khi khai báo biến này
+	
+	class Student extends person{
+		
+	}
+
+	$student=new Student();
+	echo $student->hello(); //in ra: Lớp trìu tượng
+
+
+* Trong 1 class có chứa các hàm có chứa giá trị trả về, và có thể có các hàm khai báo tham số.
+
+* Trong 1 abstract class có chứa các hàm abstract thì khi kế thừa phải định nghĩa lại các hàm này. Có thể để trống phần thân hoặc sử dụng các hàm abstract đã khai báo ở lớp cha để sử dụng theo từng lớp con khác nhau. Trường hợp không cần định nghĩa lại là lớp con đó cũng là 1 abstract class.
+
